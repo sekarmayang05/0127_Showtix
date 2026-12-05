@@ -22,7 +22,7 @@ mengelola event dan tipe tiket, serta memverifikasi pesanan.
 | 5 | Pemesanan Tiket (CRUDS, upload bukti, invoice) 
 | 6 | Favorit (CRUDS) 
 
-### Week 9 [15 November 2026] - [19 November 2026]: SRS Bab 1 sampai Bab 3
+### Minggu 1 [15 November 2026] - [19 November 2026]: SRS Bab 1 sampai Bab 3
 - **Bab 1 (Pendahuluan)**: menyusun tujuan dokumen, konvensi penulisan
   (kode kebutuhan REQ-nomor dan prioritas), target pembaca, ruang lingkup
   project, referensi, serta daftar singkatan dan akronim.
@@ -38,7 +38,7 @@ mengelola event dan tipe tiket, serta memverifikasi pesanan.
   Ditolak), dan dua metode pembayaran (transfer dengan upload bukti, dan
   bayar di loket).
 
-### Week 10 [20 November 2026 - 24 November 2026] Penyempurnaan SRS (Bab 4 sampai 6) dan Pembuatan Diagram
+### Minggu 2 [20 November 2026 - 24 November 2026] Penyempurnaan SRS (Bab 4 sampai 6) dan Pembuatan Diagram
 
 Di minggu ini aku melanjutkan penyusunan dokumen SRS Showtix dan melengkapi diagram pendukungnya. Belum ada kode aplikasi yang ditulis, jadi fokusnya masih di perancangan.
 
@@ -64,5 +64,30 @@ Berisi rancangan data aplikasi, terdiri dari:
 - Basis data memakai PostgreSQL di layanan cloud.
 - Autentikasi memakai JWT dengan refresh token.
 
-**Rencana minggu berikutnya**
-Menyiapkan struktur proyek (Android dan backend), membuat basis data sesuai RAT, lalu mulai mengerjakan fitur autentikasi.
+### Minggu 3 [25 November 2026 - 5 Desember 2026]: Revisi Kamus Data dan Diagram SRS
+
+Di minggu ini aku mengerjakan revisi pada dokumen SRS Showtix, terutama kamus data dan diagram-diagram pendukungnya. Belum ada kode aplikasi yang ditulis, jadi fokusnya masih di perancangan.
+
+**Pemeriksaan SRS (28/11/2026)**
+- Memeriksa kesesuaian SRS dengan pedoman project dan antar bab.
+- Memperbaiki bagian yang belum sinkron.
+
+**Revisi Kamus Data (04/12/2026)**
+- Kamus data dipisah per tabel: **User**, **Kategori**, **Event**, **TipeTiket**, **Pemesanan**, dan **Favorit**.
+- Setiap tabel berisi **nama kolom**, **tipe data**, **kunci** (PK, FK, atau UNIK), **keterangan**, dan **contoh data**.
+- Dengan format ini, kamus data lebih mudah dibaca dan dicocokkan dengan RAT.
+
+**Revisi Use Case Diagram (04/12/2026)**
+- Menambah relasi **include** dan **extend** antar use case, beserta penjelasannya pada Bab 2.3.
+- **Include**: Pesan Tiket dan Lihat Riwayat Pesanan selalu memakai tampilan invoice, dan Kelola Tipe Tiket selalu dibuka dari dalam Kelola Event.
+- **Extend**: Unggah Bukti Transfer hanya jalan kalau memilih transfer; Lihat Detail Event, Kelola Favorit, dan Pesan Tiket hanya dipakai kalau pengguna memilihnya; Verifikasi Pesanan dijalankan Admin dari Kelola Pesanan.
+
+**Revisi Flowchart dan Activity Diagram (05/12/2026)**
+- Diagram yang tadinya menggabungkan semua aksi dalam satu gambar sekarang dipisah per **aksi CRUDS** (tambah, lihat, ubah, hapus, cari).
+- Diagram juga dipisah per **peran** (Admin dan Pengguna), untuk fitur Kategori, Event, Tipe Tiket, Pemesanan, dan Favorit.
+- Activity diagram memakai tiga lajur: pengguna atau admin, aplikasi Android, dan backend REST API beserta database.
+
+**Perapian dokumen (05/12/2026)**
+- Menyamakan penomoran gambar menjadi urut (**Gambar 1 sampai 68**).
+- Memperbarui Revision History sampai **versi 1.0**.
+- Merapikan penulisan dokumen.
