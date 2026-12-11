@@ -92,7 +92,7 @@ Di minggu ini aku mengerjakan revisi pada dokumen SRS Showtix, terutama kamus da
 - Memperbarui Revision History sampai **versi 1.0**.
 - Merapikan penulisan dokumen.
 
-### Minggu 4 (08/12/2026 - 11/12/2026)
+### Minggu 5 (08/12/2026 - 11/12/2026)
 
 **Setup Project Backend (08/12/2026)**
 - Membuat project Node.js dan menginstall dependency utama: express, pg, bcrypt, jsonwebtoken, multer, dotenv, cors, dan nodemon (dev dependency)
