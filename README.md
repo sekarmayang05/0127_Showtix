@@ -91,3 +91,44 @@ Di minggu ini aku mengerjakan revisi pada dokumen SRS Showtix, terutama kamus da
 - Menyamakan penomoran gambar menjadi urut (**Gambar 1 sampai 68**).
 - Memperbarui Revision History sampai **versi 1.0**.
 - Merapikan penulisan dokumen.
+
+### Minggu 4 (08/12/2026 - 11/12/2026)
+
+**Setup Project Backend (08/12/2026)**
+- Membuat project Node.js dan menginstall dependency utama: express, pg, bcrypt, jsonwebtoken, multer, dotenv, cors, dan nodemon (dev dependency)
+- Menyusun struktur folder backend (src/config, src/controllers, src/middlewares, src/routes, uploads)
+- Membuat database PostgreSQL di Supabase dan menjalankan skrip pembuatan 6 tabel sesuai Kamus Data dan RAT pada SRS final (users, kategori, event, tipe_tiket, pemesanan, favorit)
+- Menghubungkan aplikasi Node.js ke database Supabase menggunakan library pg, dan memastikan koneksi berhasil
+- Membangun server dasar menggunakan Express dan memastikan server dapat berjalan di localhost
+
+**Implementasi Fitur Autentikasi (11/12/2026)**
+- Membuat endpoint Register dan Login dengan enkripsi password menggunakan bcrypt
+- Membuat sistem JWT Access Token dan Refresh Token untuk autentikasi
+- Membuat middleware verifikasi token dan middleware pembatasan akses berdasarkan role (admin/pengguna)
+- Menguji seluruh endpoint Autentikasi (Register, Login, Refresh Token, Logout) menggunakan Postman, hasil sesuai dengan yang diharapkan
+
+**Implementasi Fitur Kelola Kategori**
+- Membuat endpoint CRUDS (Create, Read, Update, Delete, Search) untuk data kategori
+- Membatasi akses Create, Update, dan Delete hanya untuk role admin
+- Menguji seluruh endpoint menggunakan Postman, hasil sesuai dengan yang diharapkan
+
+**Implementasi Fitur Kelola Event**
+- Membuat endpoint CRUDS untuk data event, termasuk relasi dengan tabel kategori
+- Menambahkan fitur upload poster event menggunakan multer
+- Membatasi akses Create, Update, dan Delete hanya untuk role admin, sedangkan Read dan Search dapat diakses pengguna
+- Menguji seluruh endpoint menggunakan Postman, hasil sesuai dengan yang diharapkan
+
+**Implementasi Fitur Kelola Tipe Tiket**
+- Membuat endpoint CRUDS untuk data tipe tiket, termasuk validasi kuota tiket
+- Membatasi akses Create, Update, dan Delete hanya untuk role admin
+- Menguji seluruh endpoint menggunakan Postman, hasil sesuai dengan yang diharapkan
+
+**Implementasi Fitur Pemesanan**
+- Membuat endpoint pemesanan tiket dengan upload bukti pembayaran menggunakan multer
+- Menambahkan validasi kuota tiket dan tanggal tutup pemesanan event
+- Membuat fitur verifikasi pesanan oleh admin (konfirmasi/tolak) beserta pengembalian kuota tiket apabila pesanan ditolak
+- Menguji seluruh endpoint menggunakan Postman, termasuk skenario validasi kuota dan batas akses berdasarkan role, hasil sesuai dengan yang diharapkan
+
+**Implementasi Fitur Favorit**
+- Membuat endpoint Create, Read, Delete, dan Search untuk fitur favorit event milik pengguna
+- Menguji seluruh endpoint menggunakan Postman, hasil sesuai dengan yang diharapkan
