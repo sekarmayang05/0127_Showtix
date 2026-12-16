@@ -1,3 +1,9 @@
 package com.example.showtix.data.model
 
-data class User()
+data class User(
+    val id: Int,
+    val nama: String,
+    val email: String,
+    val role: String,
+    val no_telp: String? = null
+)
