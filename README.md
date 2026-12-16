@@ -92,7 +92,7 @@ Di minggu ini aku mengerjakan revisi pada dokumen SRS Showtix, terutama kamus da
 - Memperbarui Revision History sampai **versi 1.0**.
 - Merapikan penulisan dokumen.
 
-### Minggu 5 (08/12/2026 - 11/12/2026)
+### Minggu 5 (8/12/2026 - 16/12/2026)
 
 **Setup Project Backend (08/12/2026)**
 - Membuat project Node.js dan menginstall dependency utama: express, pg, bcrypt, jsonwebtoken, multer, dotenv, cors, dan nodemon (dev dependency)
@@ -132,3 +132,20 @@ Di minggu ini aku mengerjakan revisi pada dokumen SRS Showtix, terutama kamus da
 **Implementasi Fitur Favorit**
 - Membuat endpoint Create, Read, Delete, dan Search untuk fitur favorit event milik pengguna
 - Menguji seluruh endpoint menggunakan Postman, hasil sesuai dengan yang diharapkan
+
+  
+- **Inisialisasi & Struktur Project Android (16/12/2026)** (`1d145ed`, `cee4e48`): membuat project Jetpack Compose dengan Kotlin (minSdk 24, compileSdk 37), menyiapkan repository GitHub terpisah dari backend, dan menyusun struktur paket berpola MVVM (`data/model`, `data/remote`, `data/local`, `repository`, `ui`, dan `utils`).
+
+- **Konfigurasi Dependency & Resource** (`f638c96`, `4c28a3d`, `6b34e3f`): menambahkan Retrofit, Gson Converter, OkHttp Logging Interceptor, Navigation Compose, ViewModel Compose, Coroutines, Coil, DataStore Preferences, dan Material Icons melalui `libs.versions.toml`, menyusun `dimens.xml` sebagai acuan ukuran antarmuka, serta membuat ikon tiket `ic_ticket.xml`.
+
+- **Model Data Aplikasi** (`0423085`, `e20ef68`, `f91fe1d`, `b93a244`, `35f53cb`, `dd3ca93`, `f104f56`): membuat data class untuk User, model autentikasi (request dan response login, register, refresh token), Kategori beserta `KategoriRequest` dan `KategoriResponse`, Event, TipeTiket lengkap dengan properti sisa kuota, Pemesanan, dan Favorit, seluruhnya mengikuti struktur tabel pada Kamus Data SRS.
+
+- **Lapisan Jaringan & Manajemen Sesi** (`2c87c85`, `cd65f24`, `7706955`, `f76ad39`, `40730ca`): menyusun `Constants` berisi base URL backend, `RetrofitClient` sebagai konfigurasi koneksi, `AuthInterceptor` untuk menyisipkan header token otentikasi secara otomatis pada setiap permintaan, serta `TokenManager` berbasis DataStore untuk menyimpan token dan data sesi pengguna.
+
+- **Fitur Autentikasi Android** (`7d26242`, `d70a399`, `1df1d99`, `3e35346`, `b914efc`): membuat `AuthRepository` sebagai penghubung ke endpoint autentikasi, `AuthViewModel` dengan validasi isian sesuai aturan pada SRS, layar `LoginScreen` dan `RegisterScreen`, serta `NavGraph` sebagai pengatur perpindahan antar layar. Ditambahkan penyimpanan sesi sehingga pengguna tetap masuk saat aplikasi dibuka kembali, dan tombol keluar untuk menghapus sesi. Seluruhnya diuji pada emulator dan terhubung ke backend.
+
+- **Fitur Kelola Kategori Android** (`8935428`, `ef080b1`, `0482384`, `369fd84`): membuat `KategoriRepository`, `KategoriViewModel`, dan `KategoriScreen` dengan fungsi tambah, lihat, ubah, hapus disertai dialog konfirmasi, dan pencarian, serta `DashboardAdminScreen` sebagai menu utama admin yang membatasi tampilan sesuai peran.
+
+- **Perancangan Antarmuka**: menyusun rancangan tampilan sembilan belas layar yang mengacu pada Bab 4.1 SRS, meliputi Login, Register, Beranda, Detail Event termasuk kondisi pendaftaran ditutup, Form Pemesanan untuk metode transfer dan loket, Invoice dengan status Menunggu dan Dikonfirmasi, Riwayat Pesanan, Daftar Favorit, Profil, Dashboard Admin, serta layar kelola kategori, event, tipe tiket, dan pesanan.
+
+- **Penyempurnaan Validasi Backend**: menambahkan aturan validasi pada seluruh controller, meliputi nama hanya boleh huruf, nama kategori tanpa angka dan simbol, nama event dan tipe tiket boleh huruf dan angka, email minimal 3 karakter dengan format valid, password minimal 8 karakter, nomor telepon hanya angka minimal 10 digit, harga minimal Rp 1.000, kuota lebih dari 0, jumlah tiket tidak boleh 0, bukti pembayaran wajib untuk metode transfer, serta pemeriksaan tanggal event dan tanggal tutup pendaftaran.
