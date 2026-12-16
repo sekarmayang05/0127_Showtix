@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Padding & margin layar -->
+    <dimen name="padding_layar">20dp</dimen>
+    <dimen name="padding_layar_auth">24dp</dimen>
+    <dimen name="padding_kartu">14dp</dimen>
+    <dimen name="padding_kartu_besar">18dp</dimen>
+    <dimen name="padding_bawah_layar">22dp</dimen>
+
+    <!-- Jarak antar elemen -->
+    <dimen name="jarak_sangat_kecil">4dp</dimen>
+    <dimen name="jarak_kecil">8dp</dimen>
+    <dimen name="jarak_sedang">12dp</dimen>
+    <dimen name="jarak_normal">16dp</dimen>
+    <dimen name="jarak_besar">20dp</dimen>
+    <dimen name="jarak_sangat_besar">28dp</dimen>
+
+    <!-- Sudut membulat -->
+    <dimen name="radius_input">12dp</dimen>
+    <dimen name="radius_tombol">14dp</dimen>
+    <dimen name="radius_kartu">16dp</dimen>
+    <dimen name="radius_kartu_besar">20dp</dimen>
+    <dimen name="radius_gambar">12dp</dimen>
+    <dimen name="radius_chip">999dp</dimen>
+    <dimen name="radius_dialog">22dp</dimen>
+    <dimen name="radius_bottom_sheet">24dp</dimen>
+
+    <!-- Tombol -->
+    <dimen name="tinggi_tombol">54dp</dimen>
+    <dimen name="tinggi_tombol_kecil">48dp</dimen>
+    <dimen name="tinggi_tombol_stepper">46dp</dimen>
+    <dimen name="ukuran_tombol_ikon">40dp</dimen>
+    <dimen name="ukuran_tombol_aksi">38dp</dimen>
+
+    <!-- Input -->
+    <dimen name="padding_input_horizontal">16dp</dimen>
+    <dimen name="padding_input_vertikal">14dp</dimen>
+
+    <!-- Ikon -->
+    <dimen name="ikon_kecil">17dp</dimen>
+    <dimen name="ikon_sedang">20dp</dimen>
+    <dimen name="ikon_navigasi">22dp</dimen>
+    <dimen name="ikon_besar">26dp</dimen>
+    <dimen name="ikon_logo">60dp</dimen>
+
+    <!-- Gambar & poster -->
+    <dimen name="poster_hero">220dp</dimen>
+    <dimen name="poster_kartu">84dp</dimen>
+    <dimen name="poster_daftar">74dp</dimen>
+    <dimen name="poster_kecil">62dp</dimen>
+    <dimen name="poster_ringkasan">56dp</dimen>
+    <dimen name="tinggi_bukti_bayar">190dp</dimen>
+    <dimen name="tinggi_barcode">86dp</dimen>
+
+    <!-- Komponen lain -->
+    <dimen name="tinggi_bottom_nav">76dp</dimen>
+    <dimen name="ukuran_avatar">78dp</dimen>
+    <dimen name="tebal_garis">1dp</dimen>
+    <dimen name="tebal_border_terpilih">2dp</dimen>
+
+    <!-- Ukuran teks -->
+    <dimen name="teks_sangat_kecil">11sp</dimen>
+    <dimen name="teks_kecil">12sp</dimen>
+    <dimen name="teks_label">13sp</dimen>
+    <dimen name="teks_isi">14sp</dimen>
+    <dimen name="teks_isi_besar">15sp</dimen>
+    <dimen name="teks_tombol">16sp</dimen>
+    <dimen name="teks_judul_kecil">19sp</dimen>
+    <dimen name="teks_judul">21sp</dimen>
+    <dimen name="teks_judul_besar">26sp</dimen>
+    <dimen name="teks_logo">34sp</dimen>
+</resources>
